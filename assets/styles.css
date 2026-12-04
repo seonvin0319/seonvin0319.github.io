@@ -616,6 +616,25 @@ footer span {
   font-size: 14px;
 }
 
+.home-publications {
+  background: var(--wash);
+  border-top: 1px solid var(--line);
+}
+
+.home-publications .featured-work {
+  margin-top: 40px;
+}
+
+.home-publications .work-meta span {
+  color: var(--accent-dark);
+}
+
+.more-link {
+  margin: 28px 0 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
 @media (max-width: 1040px) {
   :root {
     --sidebar: 210px;
