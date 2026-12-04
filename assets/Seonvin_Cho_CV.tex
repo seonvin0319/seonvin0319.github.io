@@ -44,7 +44,11 @@
   \begin{tabularx}{\textwidth}{@{}X >{\raggedleft\arraybackslash}p{0.10\textwidth}@{}}
     \textbf{#1} & \textcolor{cvgray}{#2}
   \end{tabularx}\\[-1pt]
-  {\small #3}\par\vspace{4pt}
+  {\small #3}\vspace{1pt}
+  \begin{itemize}[leftmargin=1.25em,itemsep=1pt,topsep=1pt,parsep=0pt]
+    #4
+  \end{itemize}
+  \vspace{4pt}
 }
 
 \newcommand{\ongoingentry}[3]{%
@@ -106,8 +110,7 @@ Reinforcement Learning \;\textperiodcentered\; Sequential Decision Making \;\tex
   {\textbf{Seonvin Cho}, Soohyun Choi, \href{https://sites.google.com/view/snlab}{Songnam Hong}$^{\dagger}$ \;\textperiodcentered\; \textit{Preprint} \;\textperiodcentered\; $^{\dagger}$Corresponding author\\
    \href{https://arxiv.org/pdf/2609.40149}{[arXiv]}}
   {
-    \item Proposed Role-Adaptive Policy Optimization (RAPO), which learns policy-update coefficients according to whether actions are used for critic bootstrapping or for execution.
-    \item Separated bootstrap and execution actors in TD3+BC and adapted only the inverse temperature for IQL, improving both base algorithms on D4RL locomotion and AntMaze.
+    \item Learns policy-update coefficients according to whether actions are used for critic bootstrapping or for execution.
   }
 
 \researchentry
@@ -116,8 +119,7 @@ Reinforcement Learning \;\textperiodcentered\; Sequential Decision Making \;\tex
   {Soohyun Choi$^{*}$, \textbf{Seonvin Cho$^{*}$}, \href{https://sites.google.com/view/snlab}{Songnam Hong}$^{\dagger}$ \;\textperiodcentered\; \textit{Preprint} \;\textperiodcentered\; $^{*}$Equal contribution \;\textperiodcentered\; $^{\dagger}$Corresponding author\\
    \href{https://github.com/SChoish/MPI}{[Code]} \;\; \href{https://arxiv.org/pdf/2609.03842}{[arXiv]}}
   {
-    \item Studied multi-step proximal policy improvement that re-centers each stage on the preceding policy, asking when a single improvement step is enough.
-    \item Distinguished subdivision of a fixed total horizon from additional refinement, with experiments on TD3+BC and IQL-based policy extraction in D4RL locomotion.
+    \item Studies when a single proximal improvement step suffices versus multi-step, re-centered policy improvement.
   }
 
 \researchentry
@@ -126,8 +128,7 @@ Reinforcement Learning \;\textperiodcentered\; Sequential Decision Making \;\tex
   {Soohyun Choi$^{*}$, \textbf{Seonvin Cho$^{*}$}, \href{https://sites.google.com/view/snlab}{Songnam Hong}$^{\dagger}$ \;\textperiodcentered\; \textit{AAAI 2027} \;\textperiodcentered\; $^{*}$Equal contribution \;\textperiodcentered\; $^{\dagger}$Corresponding author\\
    \href{https://github.com/SChoish/PathBridger}{[Code]} \;\; \href{https://arxiv.org/pdf/2608.29061}{[arXiv]}}
   {
-    \item Developed a hierarchical offline goal-conditioned RL framework that connects subgoal selection to short-horizon execution through explicit state-space bridges.
-    \item Combined generative endpoint proposals, transitive value-based selection, and inverse-dynamics decoding to produce executable short-horizon action chunks.
+    \item A hierarchical offline GCRL framework linking subgoal selection to short-horizon execution via state-space bridges.
   }
 
 \researchentry
@@ -136,8 +137,7 @@ Reinforcement Learning \;\textperiodcentered\; Sequential Decision Making \;\tex
   {Undergraduate Capstone Project\\
    \href{https://github.com/seonvin0319/TriMix}{[Code]} \;\; \href{https://seonvin0319.github.io/assets/Analyzing_Loss_Value_Distribution_from_Learning_Label_Noise_Data_in_the_Federated_Learning_Environment.pdf}{[Technical Report]}}
   {
-    \item Analyzed loss-value distributions in federated learning to identify unreliable samples under label noise.
-    \item Received the Best Award (Department) and Excellence Award (College of Engineering).
+    \item Analyzed loss-value distributions to identify unreliable samples under label noise in federated learning.
   }
 
 \section*{Honors \& Awards}
