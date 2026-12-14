@@ -316,11 +316,12 @@ main {
   margin-top: 28px;
 }
 
-.featured-work:not(:has(> img)) {
+.featured-work:not(:has(> img, > video)) {
   grid-template-columns: 1fr;
 }
 
-.featured-work img {
+.featured-work img,
+.featured-work video {
   display: block;
   width: 100%;
   height: auto;
@@ -627,6 +628,11 @@ footer span {
 
 .home-publications .featured-work {
   margin-top: 40px;
+}
+
+.work-demo {
+  border-radius: 4px;
+  background: #1b2133;
 }
 
 .home-publications .work-meta span {
